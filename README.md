@@ -122,7 +122,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 **Antoine Lucchini**
 
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
+- LinkedIn: [Your LinkedIn Profile]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/antoine-lucchini-573178178/))
 
 ## 🙏 Acknowledgments
 
