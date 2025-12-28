@@ -10,6 +10,8 @@ A fun and interactive iOS game built with SwiftUI and SpriteKit. Tap the soccer 
 
 Soccer Ball App is a simple yet engaging physics-based game where players must tap the soccer ball to keep it airborne. The game features realistic physics, score tracking, and a personal best system that persists between sessions.
 
+https://github.com/user-attachments/assets/02cb0822-7073-4d3c-8963-a599a3ac435b
+
 ## ✨ Features
 
 - 🎮 **Physics-based gameplay** - Realistic ball physics with gravity and bounce mechanics
